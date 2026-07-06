@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>ATM System</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="2.css">
+
+</head>
+
+<body>
+
+    <div id="app">
+
+        <!-- Login Screen -->
+
+        <div id="login-screen" class="screen active">
+            <h2>ATM Login</h2>
+            <input type="text" id="card" placeholder="Card Number">
+            <input type="password" id="pin" placeholder="PIN">
+            <button onclick="login()">Login</button>
+            <p id="login-error"></p>
+        </div>
+
+        <!-- Dashboard -->
+
+        <div id="dashboard" class="screen">
+            <h2>ATM Dashboard</h2>
+            <button onclick="showScreen('withdraw')">Withdraw</button>
+            <button onclick="showScreen('deposit')">Deposit</button>
+            <button onclick="showBalance()">Balance</button>
+            <button onclick="showStatement()">Mini Statement</button>
+            <button onclick="showScreen('pin')">Change PIN</button>
+            <button onclick="logout()">Exit</button>
+        </div>
+
+        <!-- Withdraw -->
+
+        <div id="withdraw" class="screen">
+            <h3>Withdraw</h3>
+            <input type="number" id="withdraw-amount" placeholder="Amount">
+            <button onclick="withdraw()">Submit</button>
+            <button onclick="back()">Back</button>
+            <p id="withdraw-msg"></p>
+        </div>
+
+        <!-- Deposit -->
+
+        <div id="deposit" class="screen">
+            <h3>Deposit</h3>
+            <input type="number" id="deposit-amount" placeholder="Amount">
+            <button onclick="deposit()">Submit</button>
+            <button onclick="back()">Back</button>
+            <p id="deposit-msg"></p>
+        </div>
+
+        <!-- Change PIN -->
+
+        <div id="pin" class="screen">
+            <h3>Change PIN</h3>
+            <input type="password" id="old-pin" placeholder="Old PIN">
+            <input type="password" id="new-pin" placeholder="New PIN">
+            <button onclick="changePin()">Change</button>
+            <button onclick="back()">Back</button>
+            <p id="pin-msg"></p>
+        </div>
+
+        <!-- Output -->
+
+        <div id="output" class="screen">
+            <h3 id="output-title"></h3>
+            <div id="output-data"></div>
+            <button onclick="back()">Back</button>
+        </div>
+
+    </div>
+
+    <script src="2.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,28 @@
+/* ===================== style.css ===================== */
+body {
+  font-family: Arial;
+  background: #0a0a0a;
+  color: #00ffcc;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.screen {
+  display: none;
+  flex-direction: column;
+  gap: 10px;
+  width: 300px;
+}
+.screen.active {
+  display: flex;
+}
+input,
+button {
+  padding: 10px;
+  border: none;
+}
+button {
+  background: #00ffcc;
+  cursor: pointer;
+}
